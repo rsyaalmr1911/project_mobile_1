@@ -1,8 +1,8 @@
 void main(){
   var names = <String>{};
   names.add('Tasya');
-  names.add('ilil');
-  names.add('fzdl');
+  names.add('syaa');
+  names.add('ici');
 
 print(names);
 

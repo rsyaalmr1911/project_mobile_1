@@ -1,12 +1,12 @@
 void main(){
   var name = <String, String>{};
   name['first'] = 'Tasya';
-  name['middle'] = 'ilil';
-  name['last'] = 'fzdl';
+  name['middle'] = 'ici';
+  name['last'] = 'syaa';
   
   print(name['first']);
 
-  name['middle'] = 'ilil';
+  name['middle'] = 'ici';
   print(name);
 
   name.remove('last');

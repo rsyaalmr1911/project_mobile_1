@@ -1,5 +1,5 @@
 void main() {
-  var names = ['ilil', 'Tasya', 'fzdl'];
+  var names = ['ici', 'Tasya', 'syaa'];
 
   print(names[0]);
   names[0] = 'Tasya';

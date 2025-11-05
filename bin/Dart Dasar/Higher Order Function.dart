@@ -1,5 +1,5 @@
 String filterBadWord(String name) {
-  if (name == 'gila') {
+  if (name == 'apay') {
     return '****';
   } else {
     return name;
@@ -13,5 +13,5 @@ void sayHello(String name, String Function(String) filter) {
 
 void main() {
   sayHello('Tasya', filterBadWord);
-  sayHello('gila', filterBadWord);
+  sayHello('apay', filterBadWord);
 }
